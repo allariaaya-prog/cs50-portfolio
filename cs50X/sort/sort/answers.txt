@@ -1,0 +1,22 @@
+sort1 uses: Bubble sort
+
+How do you know?: It takes less time for sorted list and more time for random list
+
+sort2 uses: Marge sort
+
+How do you know?: IIt takes the same (and less) time for sorted and random lists
+
+sort3 uses: Selection sort
+
+How do you know?: Because it takes about the same (and more) time for sorted and random lists
+
+
+//NOTES
+sort1 random10k: 0.196s
+sort1 sorted10k: 0.001s
+
+sort2 random10k:0.037s
+sort2 sorted10k:0.023s
+
+sort3 random10k:0.130s
+sort3 sorted10k:0.125s
